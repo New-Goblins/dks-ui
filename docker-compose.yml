@@ -1,0 +1,17 @@
+services:
+  dks-ui:
+    image: ${APP_NAME}:${SHA_TAG:-localdev}
+    container_name: ${APP_NAME}
+    ports:
+      - ${APP_PORT}:3000
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      - DKS_API_BASE_URL=${DKS_API_BASE_URL}
+      - ENABLE_IMAGE_URL=${ENABLE_IMAGE_URL}
+    networks:
+      - frontend
+networks:
+  frontend:
+    name: frontend
