@@ -22,6 +22,8 @@ metadata:
       icon: techdocs
 spec:
   type: website
-  system: dojo
-  owner: practice-dojo
+  system: dks
+  owner: New-Goblins
   lifecycle: production
+  dependsOn:
+    - component:default/dks-api
