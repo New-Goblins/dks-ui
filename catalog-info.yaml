@@ -6,7 +6,7 @@ metadata:
   description: Next/React Application
   annotations:
     backstage.io/techdocs-ref: dir:.
-    github.com/project-slug: liatrio/dks-ui
+    github.com/project-slug: New-Goblins/dks-ui
   tags:
     - next
     - react
